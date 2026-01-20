@@ -21,7 +21,7 @@ export function Robotic_arm({ play = false, ...props }) {
       a.reset()
     })
 
-    // ▶ play ONLY when explicitly allowed
+    // play ONLY when explicitly allowed
     if (play) {
       Object.values(actions).forEach((a) => {
         a

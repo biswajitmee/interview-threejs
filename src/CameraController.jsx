@@ -70,7 +70,7 @@ export default function CameraController({
 
       if (done) {
         setRestore(null)
-        onRestoreDone?.() // 🔥 tell App restore finished
+        onRestoreDone?.() 
       }
     }
   })
